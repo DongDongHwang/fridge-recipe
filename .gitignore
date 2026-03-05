@@ -1,0 +1,36 @@
+# Environment variables (API keys)
+.env
+FREE.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+tsconfig.tsbuildinfo
+
+# Claude Code
+.claude/
+
+# Python (legacy)
+app.py
+test_api.py
+requirements.txt
+pages/
+utils/
+prd_step1.md
+prd_step2.md
+prd_step3.md
+
+# Misc
+*.txt
+*.png
